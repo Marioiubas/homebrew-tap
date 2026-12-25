@@ -1,28 +1,28 @@
 class Computemesh < Formula
   desc "Turn the computers you own into one compute cluster"
   homepage "https://github.com/Marioiubas/computemesh"
-  version "1.4.1"
+  version "1.5.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Marioiubas/computemesh/releases/download/v1.4.1/cmesh-v1.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "499b722647383469b56aaf7192b1f8e3de5218f61ba9cd5fa8dcda59d3082cfe"
+      url "https://github.com/Marioiubas/computemesh/releases/download/v1.5.0/cmesh-v1.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "366ae9548d051699ce561ee1241e4f1637b1dd1b2d47d1878d52e63b7dad46dc"
     end
     on_intel do
-      url "https://github.com/Marioiubas/computemesh/releases/download/v1.4.1/cmesh-v1.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "6a32b1c2b92f2da90f44851bb7f04539adb88f6e6f7c48d320bb915e22a2221a"
+      url "https://github.com/Marioiubas/computemesh/releases/download/v1.5.0/cmesh-v1.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "26b0a19605404a21356d56cfae8fbfcc39379e39662ac86e401fd290f8fc0568"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Marioiubas/computemesh/releases/download/v1.4.1/cmesh-v1.4.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "99479406f12d67bb0f69e9b3a4274848eac13d49fd4032018d72f6a2ad3e6b5b"
+      url "https://github.com/Marioiubas/computemesh/releases/download/v1.5.0/cmesh-v1.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5f61d68109822d8d3ad6aee57e44301d16753a68841571ec24efe5a2be05299e"
     end
     on_intel do
-      url "https://github.com/Marioiubas/computemesh/releases/download/v1.4.1/cmesh-v1.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c02cd25c4c09ecdc9af44154c6f237754924cfa8aead1af675cc1e23f4bfeebe"
+      url "https://github.com/Marioiubas/computemesh/releases/download/v1.5.0/cmesh-v1.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "764d76b4855208c7058f356054d0e3a643dcdc34477e9554d7e2544d2fd0121e"
     end
   end
 
